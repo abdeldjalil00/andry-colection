@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Andry Collection | Luxury Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/dist/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">ANDRY <span>COLECTION</span></div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="cart-icon">
+            <i class="fas fa-shopping-bag"></i>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>New Summer Collection</h1>
+            <p>Experience the elegance of modern fashion with Andry.</p>
+            <a href="#shop" class="btn">Shop Now</a>
+        </div>
+    </section>
+
+    <section id="shop" class="products">
+        <h2 class="section-title">Our Products</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://via.placeholder.com/300x400" alt="Product 1">
+                </div>
+                <div class="product-info">
+                    <h3>Classic White Shirt</h3>
+                    <p class="price">4500 DA</p>
+                    <button class="order-btn" onclick="openOrder('Classic White Shirt', '4500 DA')">اطلب الآن</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://via.placeholder.com/300x400" alt="Product 2">
+                </div>
+                <div class="product-info">
+                    <h3>Modern Black Jacket</h3>
+                    <p class="price">8200 DA</p>
+                    <button class="order-btn" onclick="openOrder('Modern Black Jacket', '8200 DA')">اطلب الآن</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="https://via.placeholder.com/300x400" alt="Product 3">
+                </div>
+                <div class="product-info">
+                    <h3>Urban Sneakers</h3>
+                    <p class="price">6800 DA</p>
+                    <button class="order-btn" onclick="openOrder('Urban Sneakers', '6800 DA')">اطلب الآن</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeOrder()">&times;</span>
+            <h2 style="text-align: right;">تأكيد الطلب</h2>
+            <form id="purchaseForm" dir="rtl">
+                <label>المنتج المختار:</label>
+                <input type="text" id="selectedProduct" readonly style="background: #f4f4f4;">
+                
+                <label>السعر:</label>
+                <input type="text" id="selectedPrice" readonly style="background: #f4f4f4;">
+
+                <label>الاسم واللقب:</label>
+                <input type="text" placeholder="أدخل اسمك الكامل" required>
+
+                <label>رقم الهاتف:</label>
+                <input type="tel" placeholder="05 / 06 / 07" required>
+
+                <label>الولاية:</label>
+                <input type="text" placeholder="مثال: وهران، الجزائر..." required>
+
+                <button type="submit" class="submit-btn">تأكيد الشراء (الدفع عند الاستلام)</button>
+            </form>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Andry Colection. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
